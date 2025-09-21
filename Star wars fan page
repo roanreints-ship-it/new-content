@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mijn favoriete film</title>
+  <style>
+    body{
+      font-family:Arial,Helvetica,sans-serif;
+      margin:20px;
+      background:#000 url("starwars2.jpg") no-repeat center center fixed;
+      background-size:cover;
+      color:#fff;
+    }
+    header, main, footer{max-width:800px;margin:0 auto;text-align:center}
+    img{max-width:100%;height:auto;display:block;margin:0 auto}
+    iframe{width:100%;height:315px;border:0}
+    .buttons{
+      margin:20px 0;
+    }
+    .buttons a{
+      display:inline-block;
+      margin:5px;
+      padding:10px 15px;
+      background:#222;
+      color:#fff;
+      text-decoration:none;
+      border-radius:4px;
+    }
+    .buttons a:hover{background:#555}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Mijn favoriete film: Star Wars</h1>
+  </header>
+
+  <main>
+    <div class="buttons">
+      <a href="#info">Info</a>
+      <a href="#foto">Foto</a>
+      <a href="#trailer">Trailer</a>
+    </div>
+
+    <section id="info">
+      <h2>Info</h2>
+      <p>in a galaxy far far away...</p>
+    </section>
+
+    <section id="foto">
+      <h2>Afbeelding</h2>
+      <img src="starwars.jpg" alt="Poster van Star Wars">
+    </section>
+
+    <section id="trailer">
+      <h2>Trailer</h2>
+      <iframe src="https://youtu.be/GTG_TtV2JXQ?si=R5IMn7GJF8fTQZ5V" title="Trailer" allowfullscreen></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mijn fanpage</p>
+  </footer>
+</body>
+</html>
